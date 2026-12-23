@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Política de privacidad de BunOS</title>
+<style>body{margin:0;background:#faf6ec;color:#22201c;font:16px/1.6 system-ui,sans-serif}main{max-width:720px;margin:0 auto;padding:32px 20px}h1,h2,h3{line-height:1.25}a{color:#c84a2c}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd5c4;padding:8px;text-align:left;vertical-align:top}</style></head>
+<body><main><h1>Política de Privacidad de BunOS</h1>
+<p><strong>Última actualización:</strong> 23 de diciembre de 2026</p>
+<p>Esta política explica qué datos trata la aplicación <strong>BunOS</strong> ("la app"), con qué finalidad y cuáles son tus derechos. BunOS es una app de descubrimiento urbano a pie: te muestra lugares cercanos, te cuenta su historia en audio y guarda tu cuaderno de viaje.</p>
+<h2>1. Responsable del tratamiento</h2>
+<p>Eduardo Sánchez Felices, contacto: <strong>edusf96@gmail.com</strong>.</p>
+<p>BunOS <strong>no requiere crear una cuenta</strong> ni registrarte. No pedimos tu nombre, correo, teléfono ni ningún identificador personal para usar la app.</p>
+<h2>2. Qué datos tratamos y con qué finalidad</h2>
+<h3>a) Ubicación</h3>
+<ul><li><strong>Para qué:</strong> mostrarte los lugares que tienes cerca, ordenarlos por distancia, avisarte con una notificación cuando pasas junto a un sitio de interés y estimar los kilómetros que caminas.</li><li><strong>Cómo:</strong> la ubicación se procesa <strong>en tu propio dispositivo</strong>. La última posición se guarda localmente en el móvil para el cálculo de proximidad. <strong>No enviamos tus coordenadas a nuestros servidores ni las usamos para seguirte.</strong></li><li><strong>Segundo plano:</strong> si concedes el permiso "siempre", la app puede detectar que estás cerca de un lugar aunque la tengas cerrada, para enviarte la notificación. Puedes revocar este permiso en cualquier momento en los ajustes del sistema.</li></ul>
+<h3>b) Datos de uso (analítica)</h3>
+<ul><li><strong>Para qué:</strong> entender qué funciones se usan y mejorar la app.</li><li><strong>Cómo:</strong> usamos <strong>PostHog</strong> con servidores en la <strong>Unión Europea</strong> (eu.i.posthog.com). Registramos eventos <strong>seudónimos</strong>, asociados a un identificador aleatorio de instalación (no a tu nombre ni a tu correo), como "app abierta", "lugar visto", "audio reproducido", "visita registrada", "ruta abierta" o "hito desbloqueado", junto con el identificador del lugar/ruta y la ciudad. Con cada evento, PostHog envía también <strong>datos técnicos del dispositivo</strong>: fabricante, modelo, versión del sistema, idioma y zona horaria.</li><li>El identificador se <strong>renueva cada 12 meses</strong> y no creamos perfiles de persona.</li><li>Las visitas detectadas por proximidad se registran <strong>sin indicar el lugar</strong>: solo que hubo una visita y la ciudad del catálogo.</li><li><strong>No</strong> se envían tus coordenadas GPS. PostHog <strong>no usa tu IP</strong> para deducir tu ubicación. Puedes desactivar esta analítica en <strong>Perfil → Privacidad → Estadísticas de uso</strong>.</li></ul>
+<h3>c) Diagnóstico de errores</h3>
+<ul><li><strong>Para qué:</strong> detectar y corregir fallos.</li><li><strong>Cómo:</strong> si la app sufre un error, guardamos un informe técnico (mensaje de error, versión de la app y sistema operativo) en una base de datos (<strong>Supabase</strong>). En cada arranque se envía además un rastro técnico de las últimas operaciones de la sesión anterior (por ejemplo, qué audio se estaba reproduciendo), <strong>sin ubicación</strong>, para localizar cierres inesperados. No incluye datos personales.</li></ul>
+<h3>d) Reportes de contenido (voluntarios)</h3>
+<ul><li>Si nos avisas de un problema con un lugar (foto, ubicación o descripción incorrecta), enviamos ese reporte a nuestra base de datos para revisarlo. Incluye solo lo que tú escribes y el lugar reportado.</li></ul>
+<h3>e) Datos guardados solo en tu dispositivo</h3>
+<ul><li>Tus <strong>visitas</strong>, tu <strong>lista de deseos (favoritos)</strong>, tus <strong>kilómetros</strong>, hitos y <strong>ajustes</strong> se guardan <strong>únicamente en tu móvil</strong> (almacenamiento local). No salen del dispositivo hacia nuestros servidores y se borran si desinstalas la app. La única excepción es el evento seudónimo de analítica de la letra b): que hubo una visita y la ciudad, pero no el lugar.</li><li><strong>Copia de seguridad de Android:</strong> si la tienes activada en tu móvil, el sistema puede incluir estos datos (también la última posición conocida) en la copia de seguridad de tu cuenta de Google, para que no pierdas tu cuaderno de viaje si cambias de móvil. Esa copia la gestiona Google en tu cuenta; nosotros no tenemos acceso a ella. Puedes desactivarla en los ajustes de copia de seguridad del móvil.</li></ul>
+<h3>f) Actividad física (podómetro)</h3>
+<ul><li><strong>Para qué:</strong> contar tus pasos para estimar los kilómetros que caminas.</li><li><strong>Cómo:</strong> el sensor de movimiento del móvil cuenta los pasos. Los datos se <strong>quedan en el dispositivo</strong> y no se envían a nuestros servidores.</li></ul>
+<h2>3. Qué NO hacemos</h2>
+<ul><li>No vendemos ni alquilamos tus datos.</li><li>No mostramos publicidad ni usamos rastreadores publicitarios.</li><li>No creamos perfiles personales ni te seguimos entre apps.</li><li>No accedemos a tus contactos, fotos, micrófono ni cámara.</li></ul>
+<h2>4. Terceros que intervienen (encargados del tratamiento)</h2>
+<ul><li><strong>PostHog</strong> (analítica, servidores en la UE).</li><li><strong>Supabase</strong> (base de datos de contenido, diagnóstico de errores y reportes).</li><li><strong>Expo / EAS</strong> (Expo, plataforma sobre la que se construye y actualiza la app).</li><li><strong>Fuentes de contenido:</strong> los audios se sirven desde <strong>Supabase Storage</strong>, y las fotos, desde Supabase Storage o directamente desde <strong>Wikimedia Commons</strong> (<code>upload.wikimedia.org</code>), con su autor y licencia. Al mostrar estas últimas, el móvil hace una petición a Wikimedia.</li><li><strong>Google Play</strong> (distribución de la app y permisos del sistema).</li></ul>
+<p>Cada uno trata los datos según su propia política de privacidad.</p>
+<h2>5. Permisos que pide la app y por qué</h2>
+<table><tr><th>Permiso</th><th>Para qué se usa</th></tr><tr><td>Ubicación (mientras se usa)</td><td>Lugares cercanos, distancias, kilómetros.</td></tr><tr><td>Ubicación (siempre / segundo plano)</td><td>Avisos de proximidad con la app cerrada.</td></tr><tr><td>Notificaciones</td><td>Enviarte el aviso cuando pasas cerca de un lugar.</td></tr><tr><td>Actividad física</td><td>Contar pasos para estimar kilómetros (los datos quedan en el dispositivo).</td></tr></table>
+<p>Todos son opcionales: si no los concedes, la app sigue funcionando con menos funciones.</p>
+<h2>6. Conservación de los datos</h2>
+<ul><li>Los datos locales permanecen en tu móvil hasta que borras los datos de la app o la desinstalas.</li><li>Los eventos de analítica y los informes de error se conservan el tiempo necesario para su finalidad y según las políticas de los proveedores.</li></ul>
+<h2>7. Tus derechos</h2>
+<p>Como la mayoría de tus datos están <strong>solo en tu dispositivo</strong>, puedes eliminarlos en cualquier momento <strong>borrando los datos de la app o desinstalándola</strong>.</p>
+<p>Conforme al RGPD, tienes derecho a acceder, rectificar o suprimir tus datos y a oponerte a su tratamiento. Para ejercerlos, escríbenos a <strong>edusf96@gmail.com</strong>. La analítica usa un identificador aleatorio de instalación y no tu nombre ni tu correo, así que puede que no podamos vincular esos eventos a tu persona. Para dejar de enviarlos, desactívala en <strong>Perfil → Privacidad → Estadísticas de uso</strong>.</p>
+<h2>8. Menores</h2>
+<p>BunOS no está dirigida a menores de 16 años y no recopila conscientemente sus datos.</p>
+<h2>9. Cambios en esta política</h2>
+<p>Podemos actualizar esta política. Publicaremos la nueva versión con su fecha de "última actualización". El uso continuado de la app tras un cambio implica su aceptación.</p>
+<h2>10. Contacto</h2>
+<p>Para cualquier duda sobre privacidad: <strong>edusf96@gmail.com</strong>.</p>
+</main></body></html>
